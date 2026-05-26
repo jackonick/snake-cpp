@@ -1,0 +1,12 @@
+x64/
+x86/
+Debug/
+Release/
+.vs/
+*.user
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.iobj
+*.ipdb
